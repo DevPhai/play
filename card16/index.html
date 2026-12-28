@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<title>การ์ดตัวตน 16 แบบ</title><meta name="description" content="ตอบ 20 ข้อ รับการ์ดตัวละครของคุณ พร้อมสเตตัสและท่าไม้ตาย"><meta name="theme-color" content="#ffd23f"><link rel="icon" href="favicon-96.png" sizes="96x96" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:type" content="website"><meta property="og:locale" content="th_TH"><meta property="og:title" content="การ์ดตัวตน 16 แบบ"><meta property="og:description" content="ตอบ 20 ข้อ รับการ์ดตัวละครของคุณ พร้อมสเตตัสและท่าไม้ตาย"><meta property="og:url" content="https://devphai.github.io/play/card16/"><meta property="og:image" content="https://devphai.github.io/play/card16/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="ควิซบุคลิกภาพ 20 ข้อแนว MBTI ภาษาไทย ตอบแล้วได้รหัส 4 ตัวอักษรแบบ INTJ หรือ ENFP พร้อมการ์ดสะสมสไตล์เกม RPG มีอวตาร สเตตัส ท่าไม้ตาย และจุดอ่อน แต่งทรงผม สีผิว และชื่อได้ แล้วเซฟเป็นรูปไปแชร์ หน้าตาสีเหลืองสดกับตัวการ์ตูน 16 ตัว เรียกอีกอย่างว่า personality test หรือ 16 types quiz">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;600&family=Kanit:wght@600;800&display=swap">
+<style>
+:root{color-scheme:light;--ink:#1d1a3a;--bg:#ffd23f;--pap:#fffdf5;--c:#3346c8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Anuphan,Tahoma,sans-serif;overflow-x:clip}
+.w{max-width:1120px;margin:auto;padding:clamp(20px,4vw,48px) max(4vw,16px)}
+h1,h2,h3{font-family:Kanit,Tahoma,sans-serif;font-weight:800;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6.4vw,60px)}h2{font-size:clamp(26px,4vw,34px)}h3{font-size:20px}
+p{margin:0;max-width:62ch}
+button,.btn{font:600 17px/1.3 Anuphan,Tahoma,sans-serif;color:var(--ink);background:var(--pap);border:3px solid var(--ink);border-radius:12px;min-height:48px;padding:9px 20px;cursor:pointer;text-decoration:none;display:inline-block;text-align:center}
+button:hover,.btn:hover{background:#fff1b8}
+.pri{background:var(--ink);color:#fff}.pri:hover{background:#383363}
+:focus-visible{outline:4px solid #cf2a55;outline-offset:3px}
+[hidden]{display:none!important}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+#hero>div:first-child{display:grid;gap:18px;justify-items:start}
+#fan{position:relative;height:clamp(300px,42vw,430px)}
+#fan div{position:absolute;left:50%;top:50%;width:min(54%,250px);aspect-ratio:5/7;border:4px solid var(--ink);border-radius:18px;overflow:hidden;background:var(--c);color:#fff;font:800 clamp(26px,4vw,38px)/1 Kanit,sans-serif;padding:14px}
+#fan svg{display:block;width:100%;aspect-ratio:1;border:3px solid var(--ink);border-radius:10px;margin-bottom:12px}
+#fan small{display:block;font:600 15px/1.3 Anuphan,sans-serif;margin-top:6px}
+#all{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:18px}
+#all button{padding:0;overflow:hidden;background:var(--c);color:#fff;text-align:start}#all button:hover{filter:brightness(1.12)}
+#all svg{display:block;width:100%;aspect-ratio:1.25;border-bottom:3px solid var(--ink)}
+#all span{display:block;padding:8px 12px 12px;font-size:15px}#all b{display:block;font:800 22px/1.1 Kanit,sans-serif}
+.pap{background:var(--pap)}
+.fine{font-size:14.5px;line-height:1.55}
+#quiz{max-width:720px;display:grid;gap:18px}
+.prog{height:16px;border:3px solid var(--ink);border-radius:9px;background:var(--pap);overflow:hidden}.prog i{display:block;height:100%;background:#cf2a55}
+.o{background:var(--pap);border:3px solid var(--ink);border-radius:16px;padding:18px 20px;font-size:19px;font-weight:600;line-height:1.45}
+.dots{display:flex;justify-content:center;align-items:center;gap:clamp(12px,4vw,28px);padding:2px 0}
+.dots button{border-radius:50%;padding:0;min-height:0;width:52px;height:52px;font-size:14px;background:var(--pap)}
+.dots button:first-child,.dots button:last-child{width:76px;height:76px}
+.dots button:hover{background:var(--pap)}@media(hover:hover){.dots button:hover{background:#fff1b8}}.dots .on,.dots .on:hover{background:var(--ink);color:#fff}
+.tip{display:flex;justify-content:space-between;font-size:15px}
+#res>div:first-child{height:100%}#res{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:32px clamp(24px,4vw,52px);align-items:start}
+#card{display:block;width:100%;height:auto;aspect-ratio:1080/1512;position:sticky;top:16px;border-radius:20px;border:4px solid var(--ink);background:var(--c)}
+.side{display:grid;gap:24px}
+.sw{display:flex;flex-wrap:wrap;gap:8px}.sw button{width:44px;height:44px;min-height:0;padding:0;border-radius:50%}
+.sw .t{width:auto;border-radius:12px;padding:0 14px;font-size:15px}.sw [aria-pressed=true]{box-shadow:0 0 0 3px var(--bg),0 0 0 7px var(--ink)}.sw .t[aria-pressed=true]{background:var(--ink);color:#fff;box-shadow:none}
+.fld{display:grid;gap:6px}.fld>label,.fld>span{font-weight:600;font-size:15px}
+input{font:600 18px Anuphan,Tahoma,sans-serif;color:var(--ink);background:var(--pap);border:3px solid var(--ink);border-radius:12px;min-height:48px;padding:6px 14px;width:100%;max-width:320px}
+#say{min-height:26px;font-size:15px}
+dl{margin:0;display:grid;gap:10px}dt{font-weight:600}dd{margin:0}
+dialog{border:4px solid var(--ink);border-radius:20px;padding:0;width:min(520px,94vw);max-height:90vh;color:var(--ink);background:var(--pap);overflow:auto}dialog::backdrop{background:#1d1a3ac0}
+dialog img{display:block;width:auto;max-width:100%;max-height:48vh;margin:auto;border-radius:12px;-webkit-touch-callout:default;user-select:auto}dialog svg{display:block;width:100%;border-bottom:4px solid var(--ink)}dialog>div{padding:20px;display:grid;gap:14px}
+@media(max-width:760px){#hero,#res{grid-template-columns:minmax(0,1fr)}#card{max-width:430px;margin:auto;position:static}#all{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+</style></head><body>
+<main>
+<section id="home"><div class="w" id="hero"><div><h1>การ์ดตัวตน 16 แบบ</h1><p>ตอบ 20 ข้อ ใช้เวลาราว 3 นาที แล้วรับการ์ดประจำตัวพร้อมอวตาร สเตตัส และท่าไม้ตายของคุณ แต่งหน้าตาเองได้ เซฟไปแชร์ได้</p><div class="row"><button class="pri" id="go">เริ่มทำควิซ</button><button id="back2" hidden>ดูการ์ดของฉัน</button></div><p class="fine">ไม่มีข้อไหนถูกหรือผิด เลือกตามที่คุณเป็นจริง ไม่ใช่ที่อยากเป็น</p></div><div id="fan" aria-hidden="true"></div></div>
+<div class="pap"><div class="w"><h2>มีครบ 16 ตัวละคร</h2><p>แตะเพื่อดูว่าแต่ละแบบเป็นคนยังไง</p><div id="all"></div></div></div></section>
+<section id="qz" hidden><div class="w" id="quiz"><div class="row" style="justify-content:space-between"><b id="qn"></b><button id="prev">ย้อนกลับ</button></div><div class="prog"><i id="pb"></i></div><h2 id="qt" tabindex="-1"></h2><div class="o" id="oa"></div>
+<div><div class="dots" id="dots" role="group" aria-label="เลือกว่าใกล้ข้อไหน"></div></div><div class="o" id="ob"></div><p class="fine">วงใหญ่คือใช่เลย วงเล็กคือค่อนไปทางนั้น บนคอมกดเลข 1 ถึง 4 ได้</p></div></section>
+<section id="rs" hidden><div class="w" id="res"><div><img id="card" alt=""></div><div class="side">
+<div><h1 id="rt"></h1><h2 id="rn"></h2></div><p id="rd"></p>
+<div><div class="row"><button class="pri" id="share">แชร์การ์ด</button><button id="copy">คัดลอกรูปการ์ด</button><button id="save">บันทึกรูป</button><button id="ctext">คัดลอกข้อความ</button></div><p id="say" role="status"></p></div>
+<div class="fld"><label for="nm">ชื่อบนการ์ด</label><input id="nm" maxlength="18" autocomplete="off" placeholder="ใส่ชื่อเล่น"></div>
+<div id="cust" class="side" style="gap:14px"></div>
+<dl id="rx"></dl><div class="row"><button id="again">ทำควิซใหม่</button><button id="tohome">ดูครบ 16 แบบ</button></div></div></div></section>
+</main>
+<footer class="pap"><div class="w fine"><a href="../" style="display:inline-block;color:inherit;padding:0 0 12px;font-size:17px">เกมอื่นของไผ่</a><p>ทำไว้เล่นสนุกและชวนคุย คำถาม ชื่อ และตัวละครเขียนขึ้นใหม่ทั้งหมด ไม่ใช่แบบทดสอบ MBTI® ทางการและไม่เกี่ยวข้องกับ The Myers-Briggs Company ไม่ใช่การประเมินทางจิตวิทยา จึงไม่ควรใช้คัดคนเข้างานหรือตัดสินใคร คำตอบและชื่ออยู่ในเบราว์เซอร์ของคุณ ไม่ถูกส่งไปไหน</p></div></footer>
+<dialog id="dlg"></dialog>
+<script>
+{
+const $=i=>document.getElementById(i),KEY='type-card-1',INK='#1d1a3a';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+// [axis, question, option for the first letter, option for the second letter, flip the display order]
+const Q=[
+['EI','เย็นวันศุกร์ที่เหนื่อยมาทั้งสัปดาห์ อะไรชาร์จแบตให้คุณได้ดีกว่า','นัดเพื่อนกินข้าว คุยกันจนร้านปิด','กลับห้อง ปิดแจ้งเตือน อยู่กับตัวเอง',0],
+['SN','เพื่อนเพิ่งดูหนังมา คุณอยากให้เล่าอะไร','เกิดอะไรขึ้นบ้าง เล่าตามลำดับเลย','หนังอยากบอกอะไร แล้วคิดต่อได้ถึงไหน',1],
+['TF','เพื่อนมาระบายปัญหา สิ่งแรกที่คุณทำคือ','ช่วยแยกปัญหาแล้วหาทางแก้','ฟังและอยู่ข้างๆ เขาก่อน',0],
+['JP','จะไปเที่ยวกัน 3 วัน คุณสบายใจแบบไหน','มีตารางคร่าวๆ จองไว้ครบ','จองแค่ที่พัก ที่เหลือว่ากันหน้างาน',1],
+['EI','ไปงานที่รู้จักอยู่แค่คนเดียว คุณมักจะ','เดินไปทักคนใหม่ เดี๋ยวก็สนุกเอง','อยู่คุยลึกๆ กับคนไม่กี่คน',1],
+['SN','ได้ชั้นวางของมาประกอบเอง','ทำตามคู่มือทีละขั้น','ดูภาพรวมแล้วลองเดาเองก่อน',0],
+['TF','ต้องตัดสินใจเรื่องที่กระทบหลายคน คุณยึดอะไรก่อน','ใช้หลักเดียวกันกับทุกคน','ดูว่าแต่ละคนจะเจออะไรบ้าง',1],
+['JP','งานต้องส่งในอีกสองสัปดาห์','แบ่งทำทีละนิด เสร็จก่อนกำหนด','ไฟลุกตอนใกล้ส่ง แล้วพุ่งทีเดียว',0],
+['EI','เวลาคิดเรื่องยากๆ','คิดไปคุยไป พูดออกมาแล้วชัดขึ้น','คิดในหัวให้ตกผลึกก่อนค่อยพูด',0],
+['SN','มีคนเสนอไอเดียใหม่ คุณสนใจอะไรก่อน','ตัวอย่างจริงกับตัวเลข','มันจะพาไปได้ไกลแค่ไหน',1],
+['TF','งานของเพื่อนร่วมทีมมีจุดผิด','บอกตรงๆ ว่าผิดตรงไหน จะได้แก้เร็ว','เลือกคำและจังหวะ ไม่ให้เขาเสียกำลังใจ',0],
+['JP','แผนวันนี้เปลี่ยนกะทันหัน','ขอจัดแผนใหม่ให้ลงตัวก่อน','ตื่นเต้นดี ไปต่อเลย',1],
+['EI','ในกลุ่มแชตที่กำลังครึกครื้น','เป็นคนเปิดเรื่อง ส่งสติกเกอร์รัวๆ','อ่านครบ แต่ตอบเมื่อมีเรื่องจะพูดจริงๆ',1],
+['SN','ไปที่ใหม่มา สิ่งที่คุณจำได้แม่นคือ','รายละเอียด อย่างร้านหัวมุม กลิ่น ป้ายถนน','ความรู้สึกรวมๆ และเรื่องที่มันชวนให้นึกถึง',0],
+['TF','คำชมไหนทำให้คุณยิ้มกว้างกว่า','"เก่งมาก คิดได้เฉียบจริงๆ"','"ขอบคุณนะ มีเธออยู่แล้วอุ่นใจ"',1],
+['JP','โต๊ะทำงานหรือหน้าจอของคุณ','ทุกอย่างมีที่ของมัน','รกแบบที่รู้ว่าอะไรอยู่ตรงไหน',0],
+['EI','วันหยุดยาวที่ไม่มีแผนอะไรเลย','เริ่มเบื่อ ต้องหาคนไปทำอะไรด้วย','ดีใจ ได้ทำเรื่องของตัวเองเงียบๆ',0],
+['SN','ตอนอาบน้ำ หัวของคุณมักอยู่กับ','เรื่องที่ต้องทำวันนี้','เรื่องสมมติ ถ้าโลกเป็นแบบนั้นจะเป็นยังไง',1],
+['TF','เถียงกันในเรื่องที่คุณมั่นใจว่าถูก','ไล่เหตุผลกันให้จบ','พักก่อน รักษาความสัมพันธ์ไว้ก่อน',0],
+['JP','ไปกินร้านใหม่ครั้งแรก','ดูรีวิวและเลือกไว้ก่อนถึงร้าน','เปิดเมนูแล้วค่อยถามใจตัวเอง',1]];
+const AX=[['E','I','ออกไปหาคน','อยู่กับตัวเอง'],['S','N','ของจริงตรงหน้า','ภาพในหัว'],['T','F','เหตุผลนำ','ใจนำ'],['J','P','วางแผนไว้','ไหลตามจังหวะ']];
+const G={NT:['#3346c8','#6d7ff0'],NF:['#0b7d6e','#38b39f'],SJ:['#b8500f','#ee8a3c'],SP:['#cf2a55','#f56f91']};
+// code:[title, outfit colour, description, finishing move, weakness, thrives when, good teammate]
+const K={
+INTJ:['นักวางหมาก','#252c63','มองเกมยาวกว่าคนอื่นหลายตา ชอบระบบที่ทำงานได้เองและไม่ชอบทำอะไรซ้ำโดยไม่จำเป็น เงียบไม่ใช่ว่าไม่สนใจ แค่กำลังคำนวณ','เห็นตาจบตั้งแต่ตาแรก','ลืมบอกแผนให้คนอื่นรู้','มีเป้าหมายชัดและมีพื้นที่ให้คิดเงียบๆ','ENFP'],
+INTP:['นักตั้งคำถาม','#5a4bb0','สงสัยไว้ก่อนแล้วค่อยเชื่อ ชอบแกะว่าสิ่งต่างๆ ทำงานยังไง คุยเรื่องที่สนใจได้ทั้งคืนโดยไม่รู้ตัวว่าลืมกินข้าว','ถาม "ทำไม" สามชั้นรวด','เปิด 40 แท็บ ปิดไม่ลงสักแท็บ','ได้โจทย์ยากที่ไม่มีคำตอบสำเร็จรูป','ENTJ'],
+ENTJ:['แม่ทัพเดดไลน์','#8c2438','เห็นความวุ่นวายแล้วมืออยากจัดทัพ ตัดสินใจเร็ว พูดตรง และพาทีมไปถึงเส้นชัยได้จริง','แบ่งงานเสร็จก่อนจบประชุม','ลืมว่าคนอื่นต้องพักบ้าง','มีเรื่องใหญ่ให้พิชิตและมีอำนาจตัดสินใจ','INTP'],
+ENTP:['นักป่วนไอเดีย','#d9731a','คิดเร็วพูดเร็ว ชอบลองมุมตรงข้ามเพื่อดูว่าไอเดียแข็งแรงแค่ไหน อยู่ด้วยแล้วไม่มีคำว่าน่าเบื่อ','พลิกปัญหาเป็นไอเดียในสามวินาที','เริ่มสิบอย่าง จบสองอย่าง','มีคนให้โยนไอเดียใส่กันไปมา','INFJ'],
+INFJ:['ผู้อ่านใจเงียบ','#24564f','พูดน้อยแต่จับความรู้สึกคนได้ไว มีภาพของโลกที่อยากเห็นอยู่ในใจ และค่อยๆ ลงมือทำให้มันเกิด','รู้ว่าเพื่อนไม่โอเคก่อนเพื่อนจะรู้','เก็บเรื่องตัวเองไว้จนล้น','ได้ทำสิ่งที่มีความหมายกับคนที่ไว้ใจ','ENTP'],
+INFP:['กวีบนก้อนเมฆ','#6a9b4b','ข้างนอกนุ่ม ข้างในมีหลักที่ไม่ยอมงอ มองเห็นความงามในเรื่องเล็กๆ และให้ใจกับสิ่งที่เชื่อเต็มร้อย','เปลี่ยนความรู้สึกเป็นเรื่องเล่า','ตอบแชตในใจแล้วลืมพิมพ์จริง','ได้เป็นตัวเองโดยไม่ต้องอธิบาย','ENFJ'],
+ENFJ:['ผู้จุดไฟให้คน','#e0a21a','เห็นศักยภาพของคนอื่นก่อนเจ้าตัว พูดแล้วทีมมีแรง และจำได้ว่าใครกำลังพยายามเรื่องอะไรอยู่','ปลุกใจทั้งห้องด้วยประโยคเดียว','ดูแลทุกคน ยกเว้นตัวเอง','เห็นคนที่ช่วยไว้เติบโตขึ้น','INFP'],
+ENFP:['นักล่าแรงบันดาลใจ','#e2602f','ตื่นเต้นกับความเป็นไปได้ใหม่ๆ คุยกับใครก็เจอเรื่องสนุก พลังงานล้นและเผื่อแผ่ให้คนรอบตัว','ทำคนแปลกหน้าเป็นเพื่อนใน 5 นาที','ของใหม่น่าสนใจกว่าของเดิมเสมอ','มีอิสระให้ลองและมีคนลุยไปด้วย','INTJ'],
+ISTJ:['ผู้พิทักษ์เช็กลิสต์','#2f4a6b','พูดแล้วทำ รับปากแล้วเสร็จ เป็นคนที่ทุกทีมอยากมีเพราะรายละเอียดไม่เคยหลุดมือ','จำได้ว่าใครพูดอะไรไว้เมื่อไร','แผนเปลี่ยนนาทีสุดท้ายแล้วใจสั่น','กติกาชัดและทุกคนทำตามที่ตกลง','ESFP'],
+ISFJ:['ผู้ดูแลประจำกิลด์','#c05c6e','จำได้ว่าใครแพ้กุ้ง ใครชอบหวานน้อย ช่วยเงียบๆ โดยไม่หวังให้ใครเห็น แต่ถ้าหายไปทุกคนจะรู้ทันที','ยื่นของที่ต้องใช้ก่อนใครจะขอ','พูดว่า "ไม่เป็นไร" ทั้งที่เป็น','ได้ดูแลคนที่เห็นคุณค่าของกัน','ESTP'],
+ESTJ:['ผู้คุมขบวน','#54321d','ให้ทุกอย่างเข้าที่และออกตรงเวลา กล้าพูดในสิ่งที่ควรพูด และรับผิดชอบจนจบงาน','ทำเรื่องวุ่นให้เหลือสามขั้นตอน','พักผ่อนก็ยังมีตารางเวลา','มีเป้าหมายวัดผลได้และทีมที่พร้อมลุย','ISFP'],
+ESFJ:['เจ้าบ้านวงข้าว','#e8e2d0','มีเขาอยู่แล้วไม่มีใครนั่งเหงา คอยเชื่อมคนเข้าหากันและทำให้ทุกโอกาสอบอุ่นขึ้น','รวมคนได้ครบโต๊ะในชั่วโมงเดียว','คิดมากว่าคนอื่นจะโอเคไหม','ทุกคนอิ่ม ยิ้ม และอยู่กันพร้อมหน้า','ISTP'],
+ISTP:['ช่างมือไวใจนิ่ง','#566270','พูดน้อย ลงมือเลย ยิ่งสถานการณ์ตึงยิ่งนิ่ง ชอบเข้าใจของด้วยการแกะมันออกมาดู','ซ่อมเสร็จก่อนคนอื่นหาคู่มือเจอ','หายไปจากแชตสามวันโดยไม่บอก','มีของให้แกะและไม่มีใครยืนคุม','ESFJ'],
+ISFP:['ศิลปินพเนจร','#3c8fa8','ใช้ชีวิตด้วยความรู้สึกและรสนิยมของตัวเอง อ่อนโยน ไม่เร่งใคร แต่ก็ไม่ชอบให้ใครมาตีกรอบ','ทำของธรรมดาให้สวยได้','หลบความขัดแย้งจนเรื่องค้าง','ได้สร้างงานในจังหวะของตัวเอง','ESTJ'],
+ESTP:['นักลุยหน้างาน','#1f1f2c','ชอบลงสนามมากกว่านั่งวิเคราะห์ อ่านสถานการณ์ไว กล้าเสี่ยง และเอาตัวรอดเก่ง','แก้ปัญหาสดตรงหน้าได้เสมอ','เบื่อประชุมตั้งแต่สไลด์ที่สอง','มีเรื่องท้าทายที่เห็นผลทันที','ISFJ'],
+ESFP:['ดาวเด่นประจำวง','#f0b429','ห้องสว่างขึ้นเมื่อเดินเข้ามา อยู่กับปัจจุบัน ใจกว้าง และทำให้คนรอบตัวกล้าสนุกไปด้วย','เปลี่ยนวันธรรมดาเป็นปาร์ตี้','เรื่องเอกสารไว้พรุ่งนี้','มีเพื่อน มีเพลง และมีเรื่องให้หัวเราะ','ISTJ']};
+const T=Object.keys(K),grp=t=>t[1]==='N'?'N'+t[2]:'S'+t[3];
+
+/* ---------- avatar (480 x 300) ---------- */
+const HAIR=['#231c22','#5b3522','#a8642f','#e3b04b','#c8402f','#e58fb0','#4b7fd1','#d9dbe3'],SKIN=['#fbe0c8','#f2c49b','#dba06f','#b97a4b','#8a5532','#5c3822'],
+ STY=['สั้น','บ๊อบ','ยาว','หยิก','มวยคู่','ตั้ง','เกรียน','ผมแฝด'],FACE=['ยิ้ม','หัวเราะ','ชิล','มุ่งมั่น'];
+const ci=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`,pa=(d,f,m='')=>`<path d="${d}" fill="${f}" ${m}/>`,el=(x,y,a,b,f,m='')=>`<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}" ${m}/>`,re=(x,y,w,h,r,f,m='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" ${m}/>`;
+const star=(x,y,r,f)=>{let d='';for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,q=i%2?r*.45:r;d+=(i?'L':'M')+(x+Math.cos(a)*q).toFixed(1)+' '+(y+Math.sin(a)*q).toFixed(1)}return pa(d+'Z',f)};
+const back=[h=>'',h=>pa('M-54-8C-60-68 60-68 54-8L60 38Q44 54 28 44L-28 44Q-44 54-60 38Z',h),h=>pa('M-54-8C-60-70 60-70 54-8C54 30 72 70 62 100L-62 100C-72 70-54 30-54-8Z',h),
+ h=>[[-48,-22],[-56,6],[-48,32],[48,-22],[56,6],[48,32]].map(([x,y])=>ci(x,y,20,h)).join(''),h=>ci(-46,-46,20,h)+ci(46,-46,20,h),h=>'',h=>'',h=>el(-66,22,18,40,h,'transform="rotate(14 -66 22)"')+el(66,22,18,40,h,'transform="rotate(-14 66 22)"')];
+const S0='M-48 2C-56-64 56-64 48 2C38-6 32-18 24-26C6-12-18-12-30-24C-34-10-40-4-48 2Z',FR='M-48 6C-56-64 56-64 48 6L40-16Q0-26-40-16Z';
+const front=[h=>pa(S0,h),h=>pa(FR,h),h=>pa('M-49 14C-56-64 56-64 49 14C46-12 22-28 0-38C-22-28-46-12-49 14Z',h),h=>[[-38,-28],[-20,-42],[2,-46],[24,-41],[40,-27]].map(([x,y])=>ci(x,y,16,h)).join(''),h=>pa(FR,h),
+ h=>pa('M-48 2L-58-30L-42-30L-44-58L-22-46L-8-72L8-48L30-64L32-42L54-44L46-22L48 2C36-8 30-20 22-24L8-12L-6-24L-20-12L-32-22Z',h),h=>pa('M-46-6C-52-58 52-58 46-6C30-30-30-30-46-6Z',h),h=>pa(S0,h)];
+const face=(f,g)=>{const e=f===2?'<path d="M-25 8q8 7 16 0M9 8q8 7 16 0" fill="none"/>':[-17,17].map(x=>el(x,7,4.5,6.5,INK,'stroke="none"')+`<circle cx="${x+1.6}" cy="4.5" r="1.8" fill="#fff" stroke="none"/>`).join('');
+ return el(-28,20,8,5,'#ef6f6c','stroke="none" opacity=".45"')+el(28,20,8,5,'#ef6f6c','stroke="none" opacity=".45"')+e+(f===3?'<path d="M-26-6l15 5M26-6l-15 5" fill="none"/><path d="M-8 26h16" fill="none"/>':f===1?pa('M-12 20h24q-2 15-12 15t-12-15Z','#8c1f3a'):'<path d="M-9 23q9 8 18 0" fill="none"/>')+(g?'<g fill="#ffffff55"><circle cx="-18" cy="7" r="14"/><circle cx="18" cy="7" r="14"/><path d="M-4 6q4-4 8 0" fill="none"/></g>':'')};
+const HAT={
+INTJ:c=>pa('M-60 30C-70-84 70-84 60 30C52 6 50-22 0-32C-50-22-52 6-60 30Z',c),
+INTP:c=>pa('M-34-34Q-14-84 24-96Q20-62 36-34Z',c)+el(0,-32,66,12,c)+star(6,-58,9,'#ffd23f'),
+ENTJ:()=>pa('M-36-32L-42-72L-18-54L0-82L18-54L42-72L36-32Z','#ffc62b')+ci(0,-46,6,'#cf2a55'),
+ENTP:()=>pa('M-48-24C-50-72 50-72 48-24Z','#38b39f')+pa('M-14-59C-14-40-16-30-18-24L18-24C16-30 14-40 14-59Z','#fff')+'<path d="M0-60v-12"/>'+el(-16,-74,16,5,'#cf2a55')+el(16,-74,16,5,'#cf2a55'),
+INFJ:()=>'<path d="M-46-20Q0-42 46-20" fill="none" stroke="#ffd23f" stroke-width="6"/>'+pa('M-4-52a16 16 0 1 0 18 20a13 13 0 1 1-18-20Z','#fff3b0'),
+INFP:()=>[[-38,-28,'#fff'],[-20,-42,'#f7a6bd'],[2,-47,'#ffd23f'],[24,-41,'#fff'],[40,-26,'#f7a6bd']].map(([x,y,f])=>[0,1,2,3,4].map(i=>`<circle cx="${(x+Math.cos(i*1.257)*8).toFixed(1)}" cy="${(y+Math.sin(i*1.257)*8).toFixed(1)}" r="6" fill="${f}" stroke-width="2"/>`).join('')+`<circle cx="${x}" cy="${y}" r="5" fill="#ee8a3c" stroke="none"/>`).join(''),
+ENFJ:()=>[-1,1].map(s=>[[48,-8,70],[43,-26,45],[30,-40,20]].map(([x,y,a])=>el(s*x,y,6,13,'#8fc25a',`transform="rotate(${s*(a-90)} ${s*x} ${y})"`)).join('')).join('')+star(0,-46,12,'#ffd23f'),
+ENFP:()=>el(0,-30,70,12,'#c98a4b')+pa('M-38-32C-38-78-14-70 0-66C14-70 38-78 38-32Z','#c98a4b')+pa('M-38-40h76v9h-76Z','#cf2a55'),
+ISTJ:()=>pa('M-50-34C-60-70 60-70 50-34Z','#2f4a6b')+pa('M-46-36h92v12h-92Z',INK)+pa('M-40-24Q0-34 40-24Q30-10 0-12Q-30-10-40-24Z',INK)+star(0,-50,9,'#ffd23f'),
+ISFJ:()=>pa('M-50-14C-54-68 54-68 50-14Q0-46-50-14Z','#fff')+pa('M44-24l24-10l-4 18l14 10l-26 0Z','#fff')+ci(-22,-40,4,'#cf2a55')+ci(4,-46,4,'#cf2a55')+ci(28,-38,4,'#cf2a55'),
+ESTJ:()=>pa('M-32-34L-36-88Q0-96 36-88L32-34Z',INK)+pa('M-33-50h66v12h-66Z','#ee8a3c')+el(0,-32,58,10,INK),
+ESFJ:()=>pa('M-34-28L-34-46C-62-52-46-88-24-76C-14-98 14-98 24-76C46-88 62-52 34-46L34-28Z','#fff')+'<path d="M-34-40h68" fill="none"/>',
+ISTP:()=>pa('M-52-30h104v12h-104Z','#6b4a2c')+[-20,20].map(x=>ci(x,-27,17,'#c9a14a')+ci(x,-27,10,'#9fe0ea')).join(''),
+ISFP:()=>pa('M-50-28C-66-70 30-84 52-44C58-30 40-24 0-30C-24-32-40-24-50-28Z','#cf2a55')+'<path d="M4-68l4-10"/>',
+ESTP:()=>pa('M-49-24Q0-42 49-24L48-10Q0-28-48-10Z','#ffd23f')+pa('M46-20l30-8l-8 14l12 12l-34-6Z','#ffd23f'),
+ESFP:()=>'<path d="M-46-22C-46-60 46-60 46-22" fill="none" stroke-width="7"/><path d="M-20-48l-10-24M20-48l10-24" fill="none"/>'+star(-32,-80,14,'#ffd23f')+star(32,-80,14,'#ffd23f')};
+// props are held at (0,0)
+const PROP={
+INTJ:()=>pa('M-26 8h52l-4-14h-44Z','#fff')+pa('M-17-6Q-6-22-9-42h18Q6-22 17-6Z','#fff')+el(0,-42,17,6,'#fff')+ci(0,-62,18,'#fff'),
+INTP:()=>pa('M-8-66h16v24l22 40q4 10-8 10h-44q-12 0-8-10l22-40Z','#eafcff')+pa('M-20-14h40l10 16q2 6-6 6h-48q-8 0-6-6Z','#38b39f')+ci(4,-22,4,'#fff')+ci(-4,-78,5,'#38b39f'),
+ENTJ:()=>'<path d="M0 30V-88" stroke-width="7"/>'+pa('M2-86Q30-98 58-82L48-62L58-42Q30-56 2-44Z','#cf2a55')+star(26,-68,10,'#ffd23f'),
+ENTP:()=>pa('M-24-46a24 24 0 1 1 48 0q0 14-12 24v10h-24v-10q-12-10-12-24Z','#ffe98a')+pa('M-12-12h24v14h-24Z','#c9ccd6')+'<path d="M0-84v-10M-36-68l-8-6M36-68l8-6M-8-40l8 8l8-8" fill="none"/>',
+INFJ:()=>'<path d="M-14-58q14-26 28 0" fill="none"/>'+re(-22,-58,44,54,8,'#ffe98a')+pa('M0-20q-14-10 0-28q14 18 0 28Z','#ee8a3c')+pa('M-26-58h52v8h-52ZM-26-8h52v10h-52Z',INK),
+INFP:()=>pa('M0 14Q-6-40 30-88Q50-50 10-10Z','#fff')+'<path d="M-4 26Q4-30 28-80M10-34l16-6M8-22l10-4" fill="none"/>',
+ENFJ:()=>pa('M-10-28L34-58V6L-10-16Z','#fff')+pa('M-24-32h16v20h-16Z','#cf2a55')+'<path d="M44-46l14-8M48-26h16M44-6l14 8" fill="none"/>',
+ENFP:()=>'<path d="M0 10Q-10-20 8-34" fill="none"/>'+pa('M8-100L42-66L8-32L-22-66Z','#ffd23f')+pa('M8-100L8-32L-22-66Z','#38b39f')+'<path d="M-22-66h64" fill="none"/>',
+ISTJ:()=>re(-26,-76,56,74,5,'#fff')+'<path d="M-16-58l5 5l8-10M-16-36l5 5l8-10M-16-14l5 5l8-10" fill="none" stroke="#0b7d6e"/><path d="M6-56h14M6-34h14M6-12h14" fill="none"/>',
+ISFJ:()=>pa('M-24-40Q0-52 24-40Q34-10 16 2H-16Q-34-10-24-40Z','#8fd0c4')+'<path d="M-26-34q-22 2-10 24M-10-60q-6-8 0-14M8-62q-6-8 0-14" fill="none"/>'+pa('M26-26l18-14l4 6l-18 24Z','#8fd0c4')+ci(0,-50,5,'#cf2a55'),
+ESTJ:()=>ci(0,-38,32,'#ffc62b')+ci(0,-38,24,'#fff')+'<path d="M0-54v16l11 7" fill="none"/>'+re(-6,-80,12,10,3,'#ffc62b'),
+ESFJ:()=>pa('M-34-32h68q-2 34-34 34t-34-34Z','#cf2a55')+pa('M-28-32q4-20 16-14q10-16 22-2q16-4 18 16Z','#fff')+'<path d="M12-46l20-34M20-44l22-30M-14-58q-6-8 0-14" fill="none"/>',
+ISTP:()=>pa('M-7 20V-36Q-24-44-20-68L-8-58L8-58L20-68Q24-44 7-36V20Z','#c9ccd6'),
+ISFP:()=>'<path d="M0 26L6-40" stroke-width="8"/>'+pa('M-3-38h18v-14h-18Z','#c9ccd6')+pa('M-4-52Q-6-74 14-92Q22-68 16-52Z','#38b39f'),
+ESTP:()=>pa('M8-92L-24-36H-2L-12 8L30-52H6Z','#ffd23f'),
+ESFP:()=>pa('M-7-34h14l-3 54h-8Z',INK)+ci(0,-52,22,'#c9ccd6')+'<path d="M-20-58h40M-20-46h40M-6-73v42M6-73v42" fill="none" stroke-width="2.5"/>'+pa('M-22-38h44v8h-44Z','#cf2a55')};
+let uid=0;
+function avatar(t,o={},size=''){const g=G[grp(t)],i=T.indexOf(t),a={h:o.h??(i*3+(i>7?1:0))%8,hc:o.hc??[0,2,0,4,1,3,1,2,0,1,7,0,1,6,0,5][i],s:o.s??[1,0,3,1,4,0,2,1,1,2,3,1,4,0,2,3][i],f:o.f??[3,2,3,1,2,0,0,1,3,0,3,1,2,0,1,1][i],g:o.g??(t==='INTP'||t==='ISTJ')},c=K[t][1],h=HAIR[a.hc],k=SKIN[a.s],id='v'+uid++;
+ let rays='';for(let r=0;r<16;r+=2){const p=q=>{const z=(q+i*.4)/16*Math.PI*2;return`${(240+Math.cos(z)*420).toFixed(0)} ${(150+Math.sin(z)*420).toFixed(0)}`};rays+=pa(`M240 150L${p(r)}L${p(r+1)}Z`,g[0],'opacity=".32"')}
+ const dots=[...Array(9)].map((_,n)=>{const x=(n*137+i*53)%440+20,y=(n*71+i*37)%150+14;return Math.abs(x-240)<95?'':n%3?`<circle cx="${x}" cy="${y}" r="${3+n%4}" fill="#fff" opacity=".7"/>`:`<g stroke="none">${star(x,y,11,'#ffd23f')}</g>`}).join('');
+ return`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${size==='sq'?'100 0 300 300':size==='mid'?'60 10 360 288':'0 0 480 300'}" ${size==='big'?'width="1440" height="900"':'preserveAspectRatio="xMidYMid slice"'}><defs><clipPath id="${id}"><path d="M150 304C148 222 196 194 240 194C284 194 332 222 330 304Z"/></clipPath></defs><rect width="480" height="300" fill="${g[1]}"/>${rays}${dots}<ellipse cx="240" cy="322" rx="330" ry="62" fill="${g[0]}"/>
+ <g stroke="${INK}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(240 132)">${back[a.h](h)}</g>
+ ${pa('M150 304C148 222 196 194 240 194C284 194 332 222 330 304Z',c)}<g clip-path="url(#${id})"><path d="M140 304V190H196C176 230 178 270 186 304Z" fill="#000" opacity=".16" stroke="none"/></g>${pa('M224 172h32v22q-16 16-32 0Z',k)}${pa('M212 197Q240 226 268 197L262 192Q240 210 218 192Z','#fff')}<path d="M186 258v46M294 262v42" fill="none"/>
+ <g transform="translate(362 222)">${PROP[t]()}</g>${pa('M298 218Q336 252 354 222L370 236Q340 288 292 262Z',c)}${ci(362,226,13,k)}
+ <g transform="translate(240 132)">${ci(-47,8,9,k)}${ci(47,8,9,k)}${el(0,4,47,46,k)}${face(a.f,a.g)}${front[a.h](h)}${HAT[t](c)}</g></g></svg>`}
+
+/* ---------- state and scoring ---------- */
+const fresh=()=>({v:'home',q:0,ans:[],name:'',av:{}});let S=fresh();
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const done=()=>S.ans.length===Q.length&&S.ans.every(x=>[-2,-1,1,2].includes(x));
+// answers are + for the first letter; each axis has 5 questions, so a tied sum is settled by which side was picked more often
+function score(ans){let t='';const pc=AX.map(([a,b])=>{const v=ans.filter((_,i)=>Q[i][0]===a+b),s=v.reduce((x,y)=>x+y,0),m=s||v.reduce((x,y)=>x+Math.sign(y),0);t+=m>0?a:b;const p=50+s*5;return s?p:m>0?51:49});
+ const[E,s,Th,J]=pc,I=100-E,N=100-s,F=100-Th,P=100-J,z=v=>Math.round(Math.max(5,Math.min(99,v)));
+ return{t,pc,st:[['สร้างสรรค์',z(.7*N+.3*P)],['ตรรกะ',z(.75*Th+.25*N)],['เข้าใจคน',z(.7*F+.3*E)],['จัดระเบียบ',z(.75*J+.25*s)],['พลิกแพลง',z(.65*P+.35*E)],['สมาธิ',z(.65*I+.35*J)]]}}
+
+/* ---------- card image ---------- */
+const seg=typeof Intl!=='undefined'&&Intl.Segmenter?new Intl.Segmenter('th',{granularity:'word'}):null;
+let blob=null,job=0;
+async function drawCard(){const n=++job,r=score(S.ans),k=K[r.t],g=G[grp(r.t)],W=1080,H=1512;
+ try{await Promise.race([Promise.all(['800 60px Kanit','600 32px Anuphan','400 32px Anuphan'].map(f=>document.fonts.load(f,'กA1'))),new Promise(x=>setTimeout(x,2000))])}catch(e){}
+ const im=new Image;im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(avatar(r.t,S.av,'big'));await im.decode();if(n!==job)return;
+ const c=document.createElement('canvas'),x=c.getContext('2d');c.width=W;c.height=H;
+ const box=(a,b,w,h,q,f,s)=>{x.beginPath();x.roundRect(a,b,w,h,q);if(f){x.fillStyle=f;x.fill()}if(s){x.strokeStyle=INK;x.lineWidth=s;x.stroke()}};
+ const tx=(s,a,b,f,col,al='left')=>{x.font=f+',Tahoma,sans-serif';x.fillStyle=col;x.textAlign=al;x.fillText(s,a,b)};
+ const fit=(s,a,b,w,z,wt,fam,col,al)=>{do x.font=`${wt} ${z}px ${fam},Tahoma,sans-serif`;while(x.measureText(s).width>w&&--z>20);tx(s,a,b,`${wt} ${z}px ${fam}`,col,al)};
+ x.fillStyle=g[0];x.fillRect(0,0,W,H);
+ fit(S.name.trim()||'นักผจญภัย',56,122,600,64,800,'Kanit','#fff');tx(r.t,W-56,130,'800 104px Kanit','#ffd23f','right');
+ x.save();x.beginPath();x.roundRect(48,164,984,615,28);x.clip();x.drawImage(im,48,164,984,615);x.restore();box(48,164,984,615,28,null,8);
+ box(48,738,984,700,28,'#fffdf5',8);fit(k[0],88,822,640,62,800,'Kanit',INK);tx(`ใบที่ ${T.indexOf(r.t)+1}/16`,W-88,818,'600 32px Anuphan',INK,'right');
+ AX.forEach(([a,b,la,lb],i)=>{const y=876+i*66,p=r.pc[i],L=r.t[i]===a,v=L?p:100-p,bx=330,bw=420;
+  tx(a,88,y+13,'800 38px Kanit',L?g[0]:'#8b88a0');fit(la,124,y+11,190,28,L?600:400,'Anuphan',L?INK:'#6b6884');tx(b,W-88,y+13,'800 38px Kanit',L?'#8b88a0':g[0],'right');fit(lb,W-126,y+11,190,28,L?400:600,'Anuphan',L?'#6b6884':INK,'right');
+  box(bx,y-17,bw,34,17,'#e6e2f0');x.save();x.beginPath();x.roundRect(bx,y-17,bw,34,17);x.clip();x.fillStyle=g[0];x.fillRect(L?bx:bx+bw*p/100,y-17,bw*v/100,34);x.restore();box(bx,y-17,bw,34,17,null,4);
+  tx(v+'%',L?bx+16:bx+bw-16,y+11,'600 28px Anuphan','#fff',L?'left':'right')});
+ r.st.forEach(([l,v],i)=>{const a=88+(i%3)*306,y=1134+(i/3|0)*76;box(a,y,292,62,14,'#ffd23f',4);tx(l,a+18,y+42,'600 30px Anuphan',INK);tx(v,a+274,y+45,'800 40px Kanit',INK,'right')});
+ tx('ท่าไม้ตาย',88,1344,'800 32px Kanit',g[0]);fit(k[3],260,1343,730,32,600,'Anuphan',INK);tx('จุดอ่อน',88,1400,'800 32px Kanit',g[0]);fit(k[4],260,1399,730,32,400,'Anuphan',INK);
+ tx('การ์ดตัวตน 16 แบบ · ควิซเพื่อความสนุก ไม่ใช่ MBTI® ทางการ',W/2,1484,'600 27px Anuphan','#fff','center');
+ const u=c.toDataURL('image/png');blob=await new Promise(q=>c.toBlob(q,'image/png'));if(n!==job)return;const E=$('card');E.src=u;E.style.setProperty('--c',g[0]);
+ E.alt=`การ์ดของ ${S.name.trim()||'นักผจญภัย'} ${r.t} ${k[0]} `+r.st.map(q=>q.join(' ')).join(', ');
+}
+
+/* ---------- views ---------- */
+const info=t=>{const k=K[t];return`<div><dt>ท่าไม้ตาย</dt><dd>${k[3]}</dd></div><div><dt>จุดอ่อน</dt><dd>${k[4]}</dd></div><div><dt>ไปได้ดีเมื่อ</dt><dd>${k[5]}</dd></div><div><dt>เพื่อนร่วมทีมที่เติมกันได้</dt><dd>${k[6]} ${K[k[6]][0]}</dd></div>`};
+function cust(){const t=score(S.ans).t,grpo=(key,lab,list,fn)=>`<div class="fld"><span>${lab}</span><div class="sw" role="group" aria-label="${lab}">${list.map((v,i)=>fn(v,i,key)).join('')}</div></div>`,col=(v,i,k)=>`<button data-av="${k}" data-n="${i}" aria-pressed="${S.av[k]===i}" style="background:${v}" aria-label="สีที่ ${i+1}"></button>`,tx=(v,i,k)=>`<button class="t" data-av="${k}" data-n="${i}" aria-pressed="${+S.av[k]===i}">${v}</button>`;
+ $('cust').innerHTML=`<h3>แต่งอวตาร</h3>`+grpo('h','ทรงผม',STY,tx)+grpo('hc','สีผม',HAIR,col)+grpo('s','สีผิว',SKIN,col)+grpo('f','สีหน้า',FACE,tx)+grpo('g','แว่น',['ไม่ใส่','ใส่'],tx)}
+function question(){const q=Q[S.q],v=S.ans[S.q],F=q[4]?-1:1;$('qn').textContent=`ข้อ ${S.q+1} จาก ${Q.length}`;$('pb').style.width=S.q/Q.length*100+'%';$('qt').textContent=q[1];$('oa').textContent=q[4]?q[3]:q[2];$('ob').textContent=q[4]?q[2]:q[3];$('prev').textContent=S.q?'ย้อนกลับ':'หน้าแรก';
+ $('dots').innerHTML=[[2,'ข้อบน'],[1,''],[-1,''],[-2,'ข้อล่าง']].map(([n,l],i)=>`<button data-v="${n*F}" class="${v===n*F?'on':''}" aria-label="${['ข้อบนใช่เลย','ค่อนไปทางข้อบน','ค่อนไปทางข้อล่าง','ข้อล่างใช่เลย'][i]}">${l}</button>`).join('')}
+function show(v,top=true){if(v==='res'&&!done())v='home';S.v=v;save();$('home').hidden=v!=='home';$('qz').hidden=v!=='quiz';$('rs').hidden=v!=='res';$('back2').hidden=!done();
+ if(v==='quiz')question();if(v==='res'){const t=score(S.ans).t;if(S.av.h==null)S.av={h:0,hc:0,s:1,f:0,g:0};save();$('rt').textContent=t;$('rn').textContent=K[t][0];$('rd').textContent=K[t][2];$('rx').innerHTML=info(t);$('nm').value=S.name;cust();drawCard()}if(top)scrollTo(0,0)}
+let lock=0;
+function answer(v){if(Date.now()<lock)return;lock=Date.now()+220;S.ans[S.q]=v;save();for(const b of $('dots').children)b.classList.toggle('on',+b.dataset.v===v);
+ setTimeout(()=>{if(S.q<Q.length-1){S.q++;save();question();$('qt').focus({preventScroll:true});scrollTo(0,0)}else show('res')},200)}
+const note=s=>$('say').textContent=s;
+// Host pages may run this in a sandboxed frame with no clipboard or share access, so the picture itself is always offered for a long press.
+const UA=navigator.userAgent,IOS=/iP(hone|ad|od)/.test(UA)||(/Macintosh/.test(UA)&&navigator.maxTouchPoints>1),INAPP=/\bLine\/|FBAN|FBAV|Instagram/i.test(UA),TOUCH=matchMedia('(pointer:coarse)').matches;
+const file=()=>new File([blob],'my-type-card.png',{type:'image/png'}),canShare=()=>{try{return !window.claude&&!!navigator.canShare?.({files:[file()]})}catch(e){return false}};
+// A framed page may not be allowed to share. A tab of its own is, so hand the card over in the URL fragment, which never reaches a server.
+function share(){if(!blob)return;if(canShare())return navigator.share({files:[file()]}).catch(e=>{if(e.name!=='AbortError')savePic('แชร์ตรงจากหน้านี้ไม่ได้ ')});
+ if(self!==top&&navigator.share&&!window.claude&&!INAPP&&window.open(location.href.split('#')[0]+'#card='+encodeURIComponent(JSON.stringify({a:S.ans,n:S.name,v:S.av})),'_blank'))return note('เปิดการ์ดในแท็บใหม่แล้ว แตะแชร์จากแท็บนั้นได้เลย');
+ savePic('เบราว์เซอร์นี้แชร์รูปตรงๆ ไม่ได้ ')}
+function fromHash(){const m=location.hash.match(/^#card=(.+)/);if(!m)return null;try{const d=JSON.parse(decodeURIComponent(m[1])),lim={h:STY.length,hc:HAIR.length,s:SKIN.length,f:FACE.length,g:2},av={};for(const k in lim){const n=d.v?.[k];av[k]=Number.isInteger(n)&&n>=0&&n<lim[k]?n:0}
+ if(!Array.isArray(d.a)||d.a.length!==Q.length||!d.a.every(x=>[-2,-1,1,2].includes(x)))return null;return{v:'res',q:Q.length-1,ans:d.a,name:String(d.n??'').slice(0,18),av}}catch(e){return null}}
+function savePic(why=''){if(!blob)return;const dl=!IOS&&!INAPP&&!window.claude;
+ $('dlg').innerHTML=`<div><h2>บันทึกการ์ด</h2><p>${why}${TOUCH?'แตะค้างที่รูป แล้วเลือกบันทึกรูปภาพ':'คลิกขวาที่รูป แล้วเลือกบันทึกหรือคัดลอกรูปภาพ'}</p><img src="${$('card').src}" alt="${esc($('card').alt)}">${INAPP?'<p class="fine">ถ้าแตะค้างแล้วไม่มีเมนู ให้เปิดหน้านี้ใน Safari หรือ Chrome หรือแคปหน้าจอเก็บไว้</p>':''}<div class="row">${canShare()?'<button class="pri" id="sh2">แชร์การ์ด</button>':''}${dl?'<button class="pri" id="dl">ดาวน์โหลดไฟล์</button>':''}<button id="dx">ปิด</button></div></div>`;$('dlg').showModal();$('dlg').scrollTop=0}
+function download(){const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download='my-type-card.png';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000)}
+function copyText(t){const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;top:0;opacity:0';document.body.append(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();return ok}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.v&&S.v==='quiz')answer(+d.v);
+ else if(d.av){S.av[d.av]=+d.n;save();cust();drawCard();$('cust').querySelector(`[data-av="${d.av}"][data-n="${d.n}"]`).focus()}
+ else if(d.t){const t=d.t,k=K[t];$('dlg').innerHTML=avatar(t)+`<div><div><h2>${t} ${k[0]}</h2></div><p>${k[2]}</p><dl>${info(t)}</dl><button class="pri" id="dx">ปิด</button></div>`;$('dlg').showModal();$('dlg').scrollTop=0}
+ else switch(b.id){case'dx':$('dlg').close();break;case'go':if(S.ans.length===0||done()){S.q=0;S.ans=[]}show('quiz');break;case'again':S.q=0;S.ans=[];show('quiz');break;case'back2':show('res');break;case'tohome':show('home');break;
+ case'prev':if(S.q){S.q--;save();question()}else show('home');break;
+ case'copy':{const bad=()=>savePic('หน้านี้ไม่อนุญาตให้คัดลอกรูปอัตโนมัติ ');try{navigator.clipboard.write([new ClipboardItem({'image/png':blob})]).then(()=>note('คัดลอกรูปแล้ว ไปวางในแชตได้เลย'),bad)}catch(e){bad()}break}
+ case'ctext':{const r=score(S.ans),k=K[r.t];const s=(`${S.name.trim()||'ฉัน'}คือ ${r.t} ${k[0]}\n${r.st.map(q=>q.join(' ')).join(' · ')}\nท่าไม้ตาย: ${k[3]}\nจุดอ่อน: ${k[4]}`);(navigator.clipboard?.writeText(s)??Promise.reject()).catch(()=>{if(!copyText(s))throw 0}).then(()=>note('คัดลอกข้อความแล้ว'),()=>note('คัดลอกข้อความไม่ได้ในเบราว์เซอร์นี้'));break}
+ case'share':case'sh2':share();break;case'save':savePic();break;case'dl':download()}});
+let tm;$('nm').addEventListener('input',()=>{S.name=$('nm').value;save();clearTimeout(tm);tm=setTimeout(drawCard,250)});
+addEventListener('keydown',e=>{if(S.v==='quiz'&&/^[1-4]$/.test(e.key)&&!e.repeat)$('dots').children[e.key-1].click()});
+$('fan').innerHTML=[['ISFJ',-15,-40],['ENTP',14,40],['INTJ',-1,0]].map(([t,a,x])=>`<div style="--c:${G[grp(t)][0]};transform:translate(calc(-50% + ${x}%),-50%) rotate(${a}deg)">${avatar(t,{},'sq')}${t}<small>${K[t][0]}</small></div>`).join('');
+$('all').innerHTML=T.map(t=>`<button data-t="${t}" style="--c:${G[grp(t)][0]}">${avatar(t,{},'mid')}<span><b>${t}</b>${K[t][0]}</span></button>`).join('');
+const ok=d=>d&&Array.isArray(d.ans)&&d.ans.length<=Q.length&&d.q>=0&&d.q<Q.length&&d.av;
+const start=d=>{let v=d?.S;if(!ok(v))try{v=JSON.parse(localStorage.getItem(KEY))}catch(e){}const h=fromHash();if(h)S=h;else if(ok(v))S=v;show(S.v,false);if(h){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}const w=setInterval(()=>{if(blob){clearInterval(w);savePic()}},100)}};
+const hot=window.claude?.hot;hot?.snapshot(()=>({S}));hot?.ready?hot.ready(start):start(hot?.data);
+window.__c={score,Q,K,T,avatar,get S(){return S}};
+}
+</script></body></html>
