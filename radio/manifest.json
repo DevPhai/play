@@ -1,0 +1,1 @@
+{"name": "หมุนหาคลื่น", "short_name": "หมุนหาคลื่น", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#fff3dc", "theme_color": "#f0622d", "icons": [{"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}, {"src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}]}
